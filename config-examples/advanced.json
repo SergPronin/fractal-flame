@@ -1,0 +1,65 @@
+{
+  "size": {
+    "width": 3840,
+    "height": 2160
+  },
+  "iteration_count": 100000,
+  "output_path": "advanced.png",
+  "threads": 8,
+  "seed": 456,
+  "functions": [
+    {
+      "name": "swirl",
+      "weight": 1.0
+    },
+    {
+      "name": "horseshoe",
+      "weight": 0.8
+    },
+    {
+      "name": "polar",
+      "weight": 0.6
+    },
+    {
+      "name": "spherical",
+      "weight": 0.5
+    }
+  ],
+  "affine_params": [
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.5,
+      "f": 0.0
+    },
+    {
+      "a": 0.3,
+      "b": 0.0,
+      "c": 0.5,
+      "d": 0.0,
+      "e": 0.3,
+      "f": 0.5
+    },
+    {
+      "a": 0.4,
+      "b": 0.1,
+      "c": -0.3,
+      "d": -0.1,
+      "e": 0.4,
+      "f": 0.3
+    },
+    {
+      "a": 0.35,
+      "b": -0.2,
+      "c": 0.2,
+      "d": 0.2,
+      "e": 0.35,
+      "f": -0.2
+    }
+  ],
+  "gamma_correction": true,
+  "gamma": 2.2,
+  "symmetry_level": 4
+}

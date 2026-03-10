@@ -1,0 +1,16 @@
+{
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "iteration_count": 10000,
+  "output_path": "simple.png",
+  "threads": 1,
+  "seed": 42,
+  "functions": [
+    {
+      "name": "swirl",
+      "weight": 1.0
+    }
+  ]
+}

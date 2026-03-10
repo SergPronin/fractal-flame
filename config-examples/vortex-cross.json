@@ -1,0 +1,77 @@
+{
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "iteration_count": 75000,
+  "output_path": "vortex-cross.png",
+  "threads": 4,
+  "seed": 42,
+  "functions": [
+    {
+      "name": "swirl",
+      "weight": 1.0
+    },
+    {
+      "name": "swirl",
+      "weight": 0.9
+    },
+    {
+      "name": "horseshoe",
+      "weight": 0.7
+    },
+    {
+      "name": "polar",
+      "weight": 0.6
+    },
+    {
+      "name": "spherical",
+      "weight": 0.4
+    }
+  ],
+  "affine_params": [
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.5,
+      "f": 0.0
+    },
+    {
+      "a": 0.25,
+      "b": 0.0,
+      "c": 0.7,
+      "d": 0.0,
+      "e": 0.25,
+      "f": 0.0
+    },
+    {
+      "a": 0.25,
+      "b": 0.0,
+      "c": -0.7,
+      "d": 0.0,
+      "e": 0.25,
+      "f": 0.0
+    },
+    {
+      "a": 0.25,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.25,
+      "f": 0.7
+    },
+    {
+      "a": 0.25,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.25,
+      "f": -0.7
+    }
+  ],
+  "gamma_correction": true,
+  "gamma": 2.0,
+  "symmetry_level": null
+}
