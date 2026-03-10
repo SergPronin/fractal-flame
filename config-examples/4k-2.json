@@ -4,7 +4,7 @@
     "height": 2160
   },
   "iteration_count": 450000,
-  "output_path": "epic-flame-2.png",
+  "output_path": "output-4k-2.png",
   "threads": 8,
   "seed": 888,
   "functions": [

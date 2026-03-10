@@ -2,11 +2,13 @@
 
 Высокопроизводительный генератор фрактального пламени на Java. Pet-проект: Core Java, многопоточность, паттерны проектирования.
 
+*High-performance fractal flame image generator. Core Java, multithreading, design patterns.*
+
 ## Сборка и запуск
 
 ```bash
 mvn clean package
-java -jar target/project-1.0.jar -f swirl:1.0,horseshoe:0.8 -i 5000 -o result.png
+java -jar target/fractal-flame-1.0.jar -f swirl:1.0,horseshoe:0.8 -i 5000 -o result.png
 ```
 
 Или через Maven:
@@ -35,12 +37,21 @@ mvn compile exec:java -Dexec.mainClass="dev.fractal.Application" -Dexec.args="-f
 
 ```bash
 # Многопоточная генерация
-java -jar target/project-1.0.jar -f swirl:1.0,polar:0.8 -t 4 -i 10000 -o flame.png
+java -jar target/fractal-flame-1.0.jar -f swirl:1.0,polar:0.8 -t 4 -i 10000 -o flame.png
 
 # С JSON-конфигом
-java -jar target/project-1.0.jar --config config-examples/simple.json
+java -jar target/fractal-flame-1.0.jar --config config-examples/simple.json
+```
+
+## Тестирование
+
+```bash
+mvn test
+mvn jacoco:report   # отчёт в target/site/jacoco/index.html
+# Blackbox-тесты (после сборки):
+./tests/run.sh tests/cases target/fractal-flame-1.0.jar
 ```
 
 ## Стек
 
-Java 24 · Maven · JUnit 5 · SpotBugs · PMD · Spotless
+Java 24 · Maven · JUnit 5 · AssertJ · SpotBugs · PMD · Spotless

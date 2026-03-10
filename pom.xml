@@ -11,7 +11,7 @@
     </parent>
 
     <groupId>dev.fractal</groupId>
-    <artifactId>project</artifactId>
+    <artifactId>fractal-flame</artifactId>
     <version>${revision}</version>
 
     <properties>
